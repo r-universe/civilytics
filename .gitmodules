@@ -9,4 +9,4 @@
 [submodule "uscogdata"]
 	path = uscogdata
 	url = https://github.com/civilytics/uscogdata
-	branch = v0.4.0
+	branch = v0.5.0
